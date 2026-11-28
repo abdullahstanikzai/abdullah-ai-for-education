@@ -1,0 +1,127 @@
+
+/* General webpage styling */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;
+  color: #334155;
+  line-height: 1.7;
+}
+
+/* Header */
+
+header {
+  background-color: #123c59;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  font-size: 36px;
+  margin: 0;
+}
+
+header p {
+  font-size: 18px;
+}
+
+/* Main content */
+
+main {
+  max-width: 950px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+section {
+  background-color: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  border: 1px solid #dbe4ee;
+}
+
+/* Headings */
+
+h2 {
+  color: #123c59;
+  border-bottom: 2px solid #0f766e;
+  padding-bottom: 10px;
+}
+
+/* Centred responsive image */
+
+.main-image {
+  display: block;
+  width: 80%;
+  max-width: 650px;
+  height: auto;
+  margin: 25px auto;
+  border-radius: 10px;
+}
+
+/* Image gallery */
+
+.image-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.image-gallery img {
+  width: 45%;
+  min-width: 0;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* List */
+
+li {
+  margin-bottom: 10px;
+}
+
+/* Link */
+
+a {
+  color: #0f766e;
+  font-weight: bold;
+}
+
+a:hover {
+  color: #123c59;
+}
+
+/* Footer */
+
+footer {
+  background-color: #123c59;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Mobile screen styling */
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 28px;
+  }
+
+  .main-image {
+    width: 100%;
+  }
+
+  .image-gallery img {
+    width: 100%;
+  }
+
+  section {
+    padding: 15px;
+  }
+}
+
